@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:06:56.939Z",
+ "updated": "2026-11-28T21:57:47.941Z",
  "news_ids": [
   "2026-11-27-belobug-dmca",
   "2026-11-26-multiplayer-running",
@@ -53,7 +53,7 @@
     "fps": 10,
     "stability": 0.8
    },
-   "stars": 557,
+   "stars": 581,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -74,7 +74,7 @@
     "fps": 20,
     "stability": 1
    },
-   "stars": 6324,
+   "stars": 6679,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -116,7 +116,7 @@
     "fps": 3,
     "stability": 0.7
    },
-   "stars": 1565,
+   "stars": 1571,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -158,7 +158,7 @@
     "fps": 4,
     "stability": 0.4
    },
-   "stars": 248,
+   "stars": 249,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -326,7 +326,7 @@
     "fps": 3,
     "stability": "unknown"
    },
-   "stars": 3380,
+   "stars": 3381,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -347,7 +347,7 @@
     "fps": 1,
     "stability": "unknown"
    },
-   "stars": 14109,
+   "stars": 14143,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -389,7 +389,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 8793,
+   "stars": 8801,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -431,7 +431,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 406,
+   "stars": 405,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -494,7 +494,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 106,
+   "stars": 107,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -536,7 +536,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 2057,
+   "stars": 2058,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -557,7 +557,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 558,
+   "stars": 564,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -599,7 +599,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 238,
+   "stars": 237,
    "archived": false,
    "missing": false,
    "nuked": false,
