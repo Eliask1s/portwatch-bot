@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:34:31.311Z",
+ "updated": "2026-11-30T04:33:04.066Z",
  "news_ids": [
   "2026-11-29-portwatch-lab",
   "2026-11-27-belobug-dmca",
@@ -54,7 +54,7 @@
     "fps": 10,
     "stability": 0.8
    },
-   "stars": 652,
+   "stars": 658,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -75,7 +75,7 @@
     "fps": 20,
     "stability": 1
    },
-   "stars": 9472,
+   "stars": 9680,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -117,7 +117,7 @@
     "fps": 3,
     "stability": 0.7
    },
-   "stars": 1670,
+   "stars": 1688,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -327,7 +327,7 @@
     "fps": 3,
     "stability": "unknown"
    },
-   "stars": 3399,
+   "stars": 3398,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -348,7 +348,7 @@
     "fps": 1,
     "stability": "unknown"
    },
-   "stars": 14401,
+   "stars": 14433,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -390,7 +390,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 8875,
+   "stars": 8883,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -537,7 +537,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 2074,
+   "stars": 2076,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -558,7 +558,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 582,
+   "stars": 585,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -600,7 +600,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 244,
+   "stars": 246,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -621,7 +621,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 85,
+   "stars": 86,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -873,7 +873,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 101,
+   "stars": 102,
    "archived": false,
    "missing": false,
    "nuked": false,
