@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:21:14.730Z",
+ "updated": "2026-12-01T17:02:53.402Z",
  "news_ids": [
   "2026-11-29-portwatch-lab",
   "2026-11-27-belobug-dmca",
@@ -75,7 +75,7 @@
     "fps": 20,
     "stability": 1
    },
-   "stars": 11284,
+   "stars": 11369,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -327,7 +327,7 @@
     "fps": 3,
     "stability": "unknown"
    },
-   "stars": 3392,
+   "stars": 3396,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -348,7 +348,7 @@
     "fps": 1,
     "stability": "unknown"
    },
-   "stars": 14660,
+   "stars": 14667,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -369,7 +369,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 1841,
+   "stars": 1842,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -390,7 +390,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 8950,
+   "stars": 8956,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -537,7 +537,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 2089,
+   "stars": 2090,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -558,7 +558,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 599,
+   "stars": 600,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -915,7 +915,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 236,
+   "stars": 237,
    "archived": false,
    "missing": false,
    "nuked": false,
