@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-01T17:02:53.402Z",
+ "updated": "2026-12-01T20:17:35.350Z",
  "news_ids": [
+  "2026-12-01-take-two-dmca-victory",
   "2026-11-29-portwatch-lab",
   "2026-11-27-belobug-dmca",
   "2026-11-26-multiplayer-running",
@@ -54,7 +55,7 @@
     "fps": 10,
     "stability": 0.8
    },
-   "stars": 696,
+   "stars": 698,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -77,8 +78,8 @@
    },
    "stars": 11369,
    "archived": false,
-   "missing": false,
-   "nuked": false,
+   "missing": true,
+   "nuked": true,
    "proof": null
   },
   "belobug": {
@@ -119,8 +120,8 @@
    },
    "stars": 1738,
    "archived": false,
-   "missing": false,
-   "nuked": false,
+   "missing": true,
+   "nuked": true,
    "proof": null
   },
   "zettrox": {
@@ -329,8 +330,8 @@
    },
    "stars": 3396,
    "archived": false,
-   "missing": false,
-   "nuked": false,
+   "missing": true,
+   "nuked": true,
    "proof": null
   },
   "marvis": {
@@ -350,8 +351,8 @@
    },
    "stars": 14667,
    "archived": false,
-   "missing": false,
-   "nuked": false,
+   "missing": true,
+   "nuked": true,
    "proof": null
   },
   "xbox-emulator": {
@@ -369,7 +370,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 1842,
+   "stars": 1845,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -390,7 +391,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 8956,
+   "stars": 8955,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -432,7 +433,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 419,
+   "stars": 421,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -495,7 +496,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 109,
+   "stars": 108,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -560,8 +561,8 @@
    },
    "stars": 600,
    "archived": false,
-   "missing": false,
-   "nuked": false,
+   "missing": true,
+   "nuked": true,
    "proof": null
   },
   "keylime": {
@@ -705,7 +706,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 52,
+   "stars": 53,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -915,7 +916,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 237,
+   "stars": 239,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -938,7 +939,7 @@
    },
    "stars": 17,
    "archived": false,
-   "missing": false,
+   "missing": true,
    "nuked": false,
    "proof": null
   },
