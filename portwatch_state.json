@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:17:36.492Z",
+ "updated": "2026-12-01T08:40:41.269Z",
  "news_ids": [
   "2026-11-29-portwatch-lab",
   "2026-11-27-belobug-dmca",
@@ -54,7 +54,7 @@
     "fps": 10,
     "stability": 0.8
    },
-   "stars": 694,
+   "stars": 696,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -75,7 +75,7 @@
     "fps": 20,
     "stability": 1
    },
-   "stars": 11030,
+   "stars": 11108,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -327,7 +327,7 @@
     "fps": 3,
     "stability": "unknown"
    },
-   "stars": 3391,
+   "stars": 3392,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -348,7 +348,7 @@
     "fps": 1,
     "stability": "unknown"
    },
-   "stars": 14633,
+   "stars": 14641,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -369,7 +369,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 1841,
+   "stars": 1842,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -390,7 +390,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 8941,
+   "stars": 8943,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -411,7 +411,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 268,
+   "stars": 270,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -432,7 +432,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 416,
+   "stars": 418,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -495,7 +495,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 108,
+   "stars": 109,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -537,7 +537,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 2086,
+   "stars": 2089,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -558,7 +558,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 598,
+   "stars": 599,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -600,7 +600,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 248,
+   "stars": 249,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -915,7 +915,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 234,
+   "stars": 236,
    "archived": false,
    "missing": false,
    "nuked": false,
