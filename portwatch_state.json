@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:28:46.879Z",
+ "updated": "2026-12-02T05:21:35.273Z",
  "news_ids": [
   "2026-12-01-take-two-dmca-victory",
   "2026-11-29-portwatch-lab",
@@ -391,7 +391,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 8967,
+   "stars": 8973,
    "archived": false,
    "missing": false,
    "nuked": false,
@@ -769,7 +769,7 @@
     "fps": 0,
     "stability": "unknown"
    },
-   "stars": 17,
+   "stars": 18,
    "archived": false,
    "missing": false,
    "nuked": false,
